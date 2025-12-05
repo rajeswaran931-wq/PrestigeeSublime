@@ -1,0 +1,133 @@
+
+body {
+    font-family: 'Arima Koshi', normal;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    color: #bdaf70;
+    padding: 20px 0;
+    border-bottom: 2px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-image {
+    display: block; 
+    width: 300px;
+    height: 300px;
+    border: 1px solid black; 
+    object-fit: cover; 
+    border-radius: 10px; 
+    margin-bottom: 15px; 
+}
+
+.info-container {
+    width: 80%;
+    max-width: 600px;
+    margin: 0 auto 50px auto; 
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center; 
+}
+.address {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px 
+}
+
+.transport-routes {
+    padding: 15px;
+ 
+    border-radius: 8px;
+}
+
+.transport-routes h2 {
+    font-size: 1.2em;
+    margin-top: 0;
+}
+
+.transport-routes ul {
+    list-style: none; 
+    padding: 0;
+}
+
+.transport-routes li {
+    margin: 10px 0;
+    font-size: 1em;
+    
+}
+
+.transport-routes li i {
+    margin-right: 10px;
+    min-width: 20px; 
+}
+footer {
+    background-color: rgb(209, 184, 155); 
+    color: #333;
+    padding: 40px 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1200px;
+    flex-wrap: wrap;
+}
+
+.footer-services {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 200px;
+    margin: 10px 0;
+}
+
+.footer-services h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.footer-services ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-services li a {
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-services li a:hover {
+    color: #8c6c3a;
+}
+
+.logo, .snap-logo {
+    width: 35px;
+    height: 35px;
+    margin-right: 10px;
+}
+
+.blo a {
+    display: inline-block;
+}
